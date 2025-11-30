@@ -37,7 +37,13 @@ def run_quiz(self):
                 else:
                     print(f"Wrong! Correct answer is {question.options[question.correct_index]}")
             except ValueError:
+<<<<<<< HEAD
                 print("Invalid input. Skipping question.")
+=======
+<<<<<<< Updated upstream
+                print("Invalid input. Skipping question.")
+=======
+>>>>>>> e0a086a723538f4755654cf846a08f23a533ca54
 
         print()
 
