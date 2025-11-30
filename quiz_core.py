@@ -37,16 +37,9 @@ def run_quiz(self):
                 else:
                     print(f"Wrong! Correct answer is {question.options[question.correct_index]}")
             except ValueError:
-<<<<<<< HEAD
                 print("Invalid input. Skipping question.")
-=======
-<<<<<<< Updated upstream
-                print("Invalid input. Skipping question.")
-=======
->>>>>>> e0a086a723538f4755654cf846a08f23a533ca54
 
-        print()
-
+print()
         print(f"Your final score: {self.score}/{len(self.questions)}")
 
 
@@ -54,5 +47,4 @@ def run_quiz(self):
 
             quiz = Quiz("questions.txt")
 
-            quiz.run_quiz()
-           
+            quiz.run_quiz()  
