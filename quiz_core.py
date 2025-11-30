@@ -21,3 +21,20 @@ def load_questions(self, filename):
                     correct_index = int(parts[2])
                     question = Question(question_text, options, correct_index)
                     self.questions.append(question)
+def run_quiz(self):
+        for i, question in enumerate(self.questions):
+            print(f"Question {i+1}: {question.question_text}")
+            for j, option in enumerate(question.options):
+                print(f"{j+1}. {option}")
+            try:
+                user_answer = int(input("Your answer (number): ")) - 1
+                if user_answer < 0 or user_answer >= 4:
+                    print("Answer out of range. Skipping question.")
+                    continue
+                if user_answer == question.correct_index:
+                    print("Correct!")
+                    self.score += 1
+                else:
+                    print(f"Wrong! Correct answer is {question.options[question.correct_index]}")
+            except ValueError:
+                print("Invalid input. Skipping question.")
