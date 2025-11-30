@@ -39,7 +39,8 @@ def run_quiz(self):
             except ValueError:
                 print("Invalid input. Skipping question.")
 
-print()
+                print()
+                
         print(f"Your final score: {self.score}/{len(self.questions)}")
 
 
