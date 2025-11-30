@@ -37,4 +37,22 @@ def run_quiz(self):
                 else:
                     print(f"Wrong! Correct answer is {question.options[question.correct_index]}")
             except ValueError:
+<<<<<<< Updated upstream
                 print("Invalid input. Skipping question.")
+=======
+                print("Invalid input. Skipping question.")
+
+        print()
+
+        print(f"Your final score: {self.score}/{len(self.questions)}")
+
+
+        if __name__ == "_main_":
+
+            quiz = Quiz("questions.txt")
+
+            quiz.run_quiz()
+
+
+        quiz.py              
+>>>>>>> Stashed changes
