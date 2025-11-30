@@ -1,0 +1,6 @@
+What is the capital of France?|Paris,London,Berlin,Madrid|0
+What is 2 + 2?|3,4,5,6|1
+What is the color of the sky?|Blue,Green,Red,Yellow|0
+What does the acronym "CPU" stand for?|Core Processor,Central Processing Unit,Computer Processor,Core Processor User|1
+What does an animal dog do when it's happy?|Barks,bites,yawns,bounces|2
+What is the name of the largest ocean in the world?|Pacific Ocean,Australian Ocean,South|0
