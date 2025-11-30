@@ -10,7 +10,7 @@ class Quiz:
         self.score = 0
         self.load_questions(filename)
 
-def load_questions(self, filename):
+    def load_questions(self, filename):
         with open(filename, 'r') as file:
             for line in file:
                 line = line.strip()
@@ -21,31 +21,32 @@ def load_questions(self, filename):
                     correct_index = int(parts[2])
                     question = Question(question_text, options, correct_index)
                     self.questions.append(question)
-def run_quiz(self):
+    def run_quiz(self):
         for i, question in enumerate(self.questions):
-            print(f"Question {i+1}: {question.question_text}")
+            print(f"\nQuestion {i+1}: {question.question_text}")
             for j, option in enumerate(question.options):
                 print(f"{j+1}. {option}")
             try:
-                user_answer = int(input("Your answer (number): ")) - 1
+                user_answer = int(input("\nYour answer (number): ")) - 1
                 if user_answer < 0 or user_answer >= 4:
-                    print("Answer out of range. Skipping question.")
+                    print("\n🤔 Answer out of range. Skipping question.")
                     continue
                 if user_answer == question.correct_index:
-                    print("Correct!")
+                    print("\n✅ Correct!")
                     self.score += 1
                 else:
-                    print(f"Wrong! Correct answer is {question.options[question.correct_index]}")
+                    print(f"\n❌ Wrong! Correct answer is {question.options[question.correct_index]}")
             except ValueError:
-                print("Invalid input. Skipping question.")
+                print("\n❌ Invalid input. Skipping question.")
 
                 print()
-                
-        print(f"Your final score: {self.score}/{len(self.questions)}")
+
+        print(f"\n🎉 Your final score: {self.score}/{len(self.questions)}")
 
 
-        if __name__ == "_main_":
+if __name__ == "__main__":
 
-            quiz = Quiz("questions.txt")
+    quiz = Quiz("questions.txt")
 
-            quiz.run_quiz()  
+
+    quiz.run_quiz()  
