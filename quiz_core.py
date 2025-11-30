@@ -40,7 +40,6 @@ def run_quiz(self):
 <<<<<<< Updated upstream
                 print("Invalid input. Skipping question.")
 =======
-                print("Invalid input. Skipping question.")
 
         print()
 
